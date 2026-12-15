@@ -130,6 +130,12 @@
     .site-header { flex-direction: column; align-items: flex-start; gap: 14px; }
     .site-nav { width: 100%; gap: 12px 18px; }
   }
+  /* Hesperdale origins: transparent character renders on a shared ground */
+  .hd-origins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px,100%), 1fr)); gap: clamp(12px,2vw,20px); }
+  .hd-origins figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .hd-origins img { width: 100%; aspect-ratio: 886 / 900; object-fit: contain; display: block; background: radial-gradient(ellipse at 50% 85%, #1c2420 0%, #111614 70%); border: 1px solid rgba(250,255,228,.1); }
+  .hd-origins figcaption { display: flex; flex-direction: column; gap: 3px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; color: #a4d1c6; }
+  .hd-origins b { font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #3d8e79; }
   /* LinkedIn posts: static image cards, not iframes - Firefox/Brave block linkedin.com embeds as social trackers */
   .li-card { display: block; border: 1px solid rgba(250,255,228,.12); border-radius: 12px; overflow: hidden; background: #111614; }
   .li-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: opacity .2s; }
@@ -334,53 +340,99 @@
     <details class="om-fade">
       <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
         <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">04</span>
-        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Project Vesper</span>
-        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Souls-like action game · Solo · 2026-present</span>
+        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Hesperdale</span>
+        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Souls-like action RPG · Solo · Aug–Nov 2026</span>
         <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
       </summary>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px);padding:6px 0 56px clamp(0px,5vw,72px)">
-        <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Level design</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Designing the critical path through a gothic cathedral complex, with optional content branching off the main route.</p>
+      <div style="padding:6px 0 64px clamp(0px,5vw,72px);display:flex;flex-direction:column;gap:56px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px)">
+          <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
+            <p style="margin:0;font-size:19px;line-height:1.5;letter-spacing:-0.01em;color:#faffe4;text-wrap:pretty">“A war ended in a single night, and the gods gave their gift to the man who won it. You are the one chosen to take it back.”</p>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Premise</div>
+              <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">A short, complete souls-like: one hand-built estate, played from start to final boss in an evening. The story is told in cutscenes, and the official history of Cardinal Marrow's crowning turns out to be a lie.</p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Level design</div>
+              <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">One road through five areas with no loading screens: the Old Cathedral, a graveyard, a burned village, a ~690 m canyon bridge and the Great Cathedral, where Marrow waits as the final boss.</p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Combat &amp; AI</div>
+              <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Every action costs stamina. Stance breaks, bleed build-up, stealth backstabs and nine weapons; enemies hear your footsteps, the Werewolf feeds until it spots you, and bosses fight in multiple phases.</p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Technical</div>
+              <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">33 C++ classes (~8,700 lines) on a Blueprint gameplay base, 14.5k lines of Python editor automation and 22 scripted gameplay tests. Holds 60 fps at 1440p on an RTX 3060 Ti with Lumen, no ray tracing required.</p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Production</div>
+              <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Built alone in about 3.5 months across 340+ commits, one feature at a time, with an outside playtester. AI use disclosed: Claude Code for code, automation and testing; AI video tools for the opening film; AI voice for the trailer narration.</p>
+            </div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">Unreal Engine 5 · C++ · Final Year Degree Project · Windows build</div>
           </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Narrative</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Writing narrative and environmental storytelling; restaged the central battle as a one-sided ambush to align level with story.</p>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Production</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Building the cutscenes as an AI-generated pipeline, scoping one project across two module briefs.</p>
-          </div>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">Unreal Engine 5 · Final Year Degree Project, in progress</div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:14px">
-          <div class="car">
-            <div style="position:relative;width:100%;aspect-ratio:4/3;background:#0a0a0a;overflow:hidden">
-              <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
-                <img src="./assets/vesper-approach.png" alt="Cathedral silhouette at dusk, seen from the approach bridge" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-exterior.png" alt="Cathedral facade above the graveyard steps" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-bridge.png" alt="The bridge through mist and bare trees" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-godrays.png" alt="Light shafts over leaning grave crosses" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-graveyard.png" alt="Graveyard clearing in fog" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-nave.png" alt="Ruined nave toward the stained glass" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-altar.png" alt="Altar flanked by kneeling angel statues" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-nave-above.png" alt="The altar seen from the upper gallery" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-stair.png" alt="Spiral tower stair below stained glass" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/vesper-cellar.png" alt="Candlelit timber cellar" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div class="car">
+              <div style="position:relative;width:100%;aspect-ratio:16/9;background:#0a0a0a;overflow:hidden">
+                <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
+                  <img src="./assets/hd-cathedral.webp" alt="The Great Cathedral against a burning dusk sky" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-bridge.webp" alt="Crossing the canyon bridge toward the Great Cathedral" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-graveyard.webp" alt="The player resting a greatsword in the misty graveyard" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-sigil.webp" alt="Discovering an enchanted sigil, the game's rest point" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-village.webp" alt="Gameplay outside the cathedral walls" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-combat.webp" alt="Torchlit combat inside a timber hall" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-werewolf.webp" alt="The Werewolf, an enemy that feeds until it spots the player" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-ruins.webp" alt="A ruined cathedral nave strewn with rubble" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-canyon.webp" alt="A dead tree and shrine gate on the road at sunset" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-crown.webp" alt="Cardinal Marrow is crowned" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-mother.webp" alt="The Senior Mother by lamplight" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                  <img src="./assets/hd-gift.webp" alt="A golden helmed figure in a blaze of light" loading="lazy" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                </div>
+                <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
+                <button type="button" class="car-arrow r" aria-label="Next image">→</button>
               </div>
-              <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
-              <button type="button" class="car-arrow r" aria-label="Next image">→</button>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
+                <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
+                <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
+              </div>
             </div>
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
-              <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
-              <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
-            </div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#3d8e79">Gameplay, key art &amp; cutscene stills</div>
           </div>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#3d8e79">In-development screenshots</div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Gameplay &amp; feature trailer · 4 min 37 s · sound on</div>
+          <div style="position:relative;width:100%;aspect-ratio:16/9;background:#111614;border:1px solid rgba(250,255,228,.14)">
+            <iframe src="https://www.youtube-nocookie.com/embed/XOE1uyNJFj8?rel=0" title="Hesperdale gameplay and feature trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;display:block"></iframe>
+          </div>
+          <a href="https://youtu.be/XOE1uyNJFj8" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;border-bottom:1px solid #3d8e79;padding-bottom:4px;align-self:flex-start">Open on YouTube →</a>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Four origins, one set of rules</div>
+            <p style="margin:0;max-width:60ch;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Each origin comes as a man or a woman: eight playable characters, each starting with its own weapon and armour.</p>
+          </div>
+          <div class="hd-origins">
+            <figure><img src="./assets/hd-origin-knight.webp" alt="Knight origin in full plate armour" loading="lazy"><figcaption><b>Knight</b>Templar Greatsword</figcaption></figure>
+            <figure><img src="./assets/hd-origin-assassin.webp" alt="Assassin origin in a dark hood" loading="lazy"><figcaption><b>Assassin</b>Curved Sword</figcaption></figure>
+            <figure><img src="./assets/hd-origin-hunter.webp" alt="Hunter origin in leather and furs" loading="lazy"><figcaption><b>Hunter</b>Spear</figcaption></figure>
+            <figure><img src="./assets/hd-origin-cultist.webp" alt="Cultist origin with an antlered headdress" loading="lazy"><figcaption><b>Cultist</b>Twin Daggers</figcaption></figure>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Game design document · 69 pages</div>
+            <a href="./assets/Hesperdale-GDD.pdf" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;white-space:nowrap;border-bottom:1px solid #3d8e79;padding-bottom:3px">Open ↗</a>
+          </div>
+          <div style="position:relative;border:1px solid rgba(250,255,228,.16);background:#111614">
+            <iframe src="./assets/Hesperdale-GDD.pdf#view=FitH" title="Hesperdale game design document" loading="lazy" style="width:100%;height:min(80vh,880px);min-height:460px;border:0;display:block;background:#faffe4"></iframe>
+          </div>
+          <a class="chip" href="./assets/Hesperdale-GDD.pdf" download style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#0b0e0d;background:#b2d8a7;padding:10px 16px;align-self:flex-start">Download GDD (15 MB) ↓</a>
         </div>
       </div>
     </details>
+
 
     <details class="om-fade">
       <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12);border-bottom:1px solid rgba(250,255,228,.12)">
@@ -599,7 +651,7 @@
   }
   setInterval(advance, HOLD_MS);
 })();
-// Carousels - one function drives all three (Project Arc, False Memory, Project Vesper)
+// Carousels - one function drives all three (Project Arc, False Memory, Hesperdale)
 document.querySelectorAll('.car').forEach(function (car) {
   var track = car.querySelector('.car-track');
   var n = track.children.length;
