@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kavyanssh H Srivastav · Portfolio Showcase</title>
-<meta name="description" content="Real-time environments in Unreal Engine 5. Portfolio Showcase. Selected work, virtual production research, and cinematics by Kavyanssh H Srivastav.">
+<title>Kavyanssh H Srivastav · Game Designer · Portfolio</title>
+<meta name="description" content="Game designer working in Unreal Engine 5. Hesperdale, a solo souls-like with a full GDD; False Memory, a playable psychological horror game; plus environments, virtual production and web tools by Kavyanssh H Srivastav.">
 <link rel="preload" href="./assets/fonts/CabinetGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /* Self-hosted type - Cabinet Grotesk (display + body), IBM Plex Mono (labels) */
@@ -136,6 +136,10 @@
   .hd-origins img { width: 100%; aspect-ratio: 886 / 900; object-fit: contain; display: block; background: radial-gradient(ellipse at 50% 85%, #1c2420 0%, #111614 70%); border: 1px solid rgba(250,255,228,.1); }
   .hd-origins figcaption { display: flex; flex-direction: column; gap: 3px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; color: #a4d1c6; }
   .hd-origins b { font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #3d8e79; }
+  /* project facts: role, team, length, build - the fields reviewers scan first */
+  .facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px,100%), 1fr)); gap: 16px 20px; padding: 18px 0; border-top: 1px solid rgba(250,255,228,.12); border-bottom: 1px solid rgba(250,255,228,.12); }
+  .facts dt { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #3d8e79; }
+  .facts dd { margin: 5px 0 0; font-size: 15px; line-height: 1.45; color: #faffe4; }
   /* LinkedIn posts: static image cards, not iframes - Firefox/Brave block linkedin.com embeds as social trackers */
   .li-card { display: block; border: 1px solid rgba(250,255,228,.12); border-radius: 12px; overflow: hidden; background: #111614; }
   .li-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: opacity .2s; }
@@ -157,8 +161,8 @@
   <header class="site-header" style="position:sticky;top:0;z-index:20;display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 18px">
     <a href="#top" style="font-size:15px;font-weight:600;letter-spacing:-0.01em;color:#faffe4">Kavyanssh H Srivastav</a>
     <nav class="site-nav" style="display:flex;align-items:baseline;flex-wrap:wrap;gap:14px 22px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase">
+      <a class="navlink" href="#about" style="color:#a4d1c6">About</a>
       <a class="navlink" href="#work" style="color:#a4d1c6">Work</a>
-      <a class="navlink" href="#practice" style="color:#a4d1c6">Practice</a>
       <a class="navlink" href="#contact" style="color:#a4d1c6">Contact</a>
       <a class="chip" href="./assets/Kavyanssh-H-Srivastav-CV.pdf" download style="color:#0b0e0d;background:#b2d8a7;padding:7px 13px;font-weight:500">CV ↓</a>
     </nav>
@@ -174,9 +178,46 @@
     </div>
     <div class="hero-card" style="padding:clamp(52px,6.5vw,88px) clamp(26px,4.5vw,60px) clamp(52px,6.5vw,80px)">
       <div class="hero-content">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#a4d1c6;margin-bottom:44px">Real-time environments · Unreal Engine 5 · Noida, India</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#a4d1c6;margin-bottom:44px">Game designer · Unreal Engine 5 · Noida, India</div>
       <h1 style="margin:0;max-width:16ch;font-size:clamp(48px,7.4vw,104px);line-height:0.94;letter-spacing:-0.032em;font-weight:700;text-wrap:balance">Portfolio Showcase.</h1>
-      <p style="margin:52px 0 0;max-width:62ch;font-size:19px;line-height:1.62;color:rgba(250,255,228,.78);text-wrap:pretty">Final-year Animation &amp; Multimedia student designing real-time environments in Unreal Engine. Published a psychological horror game built on lighting and level design; degree research on virtual production graded A. Seeking a master's in game design or immersive media.</p>
+      <p style="margin:52px 0 0;max-width:62ch;font-size:19px;line-height:1.62;color:rgba(250,255,228,.78);text-wrap:pretty">I design and build complete, playable games in Unreal Engine 5, from combat systems and level layouts to the documents behind them: Hesperdale, a solo souls-like with a 69-page GDD, and False Memory, a psychological horror game playable on itch.io. Final-year Animation &amp; Multimedia student with a background in real-time environments, seeking a master's in game design or immersive media.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding:72px 0 0" class="om-fade">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(48px,6vw,80px);padding-bottom:72px;border-bottom:1px solid rgba(250,255,228,.12)">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79;margin-bottom:36px">Education</div>
+        <div style="font-size:22px;font-weight:600;letter-spacing:-0.02em;line-height:1.28;max-width:26ch">B.Sc. (Hons.) Animation &amp; Multimedia</div>
+        <div style="margin-top:10px;font-size:16px;color:rgba(250,255,228,.74)">Birla Institute of Technology, Mesra, Noida</div>
+        <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">
+          <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">2023-2027</span>
+          <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">CGPA 8.27 / 10</span>
+          <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">Final-year average 9.00</span>
+        </div>
+        <div style="margin-top:24px;font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.66);max-width:46ch">A+ in Game Design, Game Engine, 3D Compositing for Camera, UI/UX and Production Design Workshop.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79;margin-bottom:36px">Skills &amp; tools</div>
+        <div style="display:flex;flex-direction:column;gap:26px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:17px;font-weight:600;color:#b2d8a7">Game design</div>
+            <div style="font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.72)">Combat &amp; systems design · level design · narrative &amp; cutscenes · UI/UX · GDD writing · playtesting &amp; iteration</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:17px;font-weight:600;color:#b2d8a7">Engine &amp; code</div>
+            <div style="font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.72)">Unreal Engine 5 · Blueprints · C++ · Python editor automation · Git · React &amp; TypeScript</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:17px;font-weight:600;color:#b2d8a7">Environments &amp; virtual production</div>
+            <div style="font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.72)">Environment composition · lighting · art direction · Composure · Lightcraft Jetset · Autoshot · Beeble AI · USD/USDZ · PBR · camera tracking</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:17px;font-weight:600;color:#b2d8a7">3D &amp; software</div>
+            <div style="font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.72)">Maya (rigging, skinning, animation) · DaVinci Resolve · Photoshop · Illustrator · Animate · drone videography</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -189,70 +230,20 @@
     <details open class="om-fade">
       <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
         <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">01</span>
-        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Project Arc</span>
-        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Real-time architectural visualisation · Client engagement</span>
-        <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
-      </summary>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px);padding:6px 0 56px clamp(0px,5vw,72px)">
-        <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Scope</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Directed level design, interface, motion and colour for a product that began as personal work and was subsequently commissioned.</p>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Problem solved</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Diagnosed a first-launch stutter caused by driver shader compilation and specified a shader preparation stage to resolve it.</p>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Status</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84)">Unreal Engine 5. Complete, awaiting deployment.</p>
-          </div>
-          <a href="https://youtu.be/bsz7VxMZJns" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;border-bottom:1px solid #3d8e79;padding-bottom:4px;align-self:flex-start">Watch the walkthrough →</a>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:14px">
-          <div class="car">
-            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#111614;overflow:hidden">
-              <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
-                <img src="./assets/arch-mainmenu.png" alt="Atelier OS main menu" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-kitchen.png" alt="Kitchen, real-time interior render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-living.png" alt="Living room, real-time interior render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-gaming.png" alt="Study and gaming setup render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-configure.png" alt="In-scene furniture configurator" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-compare-cart.png" alt="Variant compare view and cart" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-settings.png" alt="Graphics settings panel" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-loading.png" alt="Scene compile and shader preparation stage" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/arch-loadsave.png" alt="Load save dialog over a saved scene" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-              </div>
-              <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
-              <button type="button" class="car-arrow r" aria-label="Next image">→</button>
-            </div>
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
-              <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
-              <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
-            </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Full walkthrough</div>
-            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#111614;border:1px solid rgba(250,255,228,.14)">
-              <iframe src="https://www.youtube-nocookie.com/embed/bsz7VxMZJns?rel=0" title="ProjectArch walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;display:block"></iframe>
-            </div>
-            <a href="https://youtu.be/bsz7VxMZJns" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;border-bottom:1px solid #3d8e79;padding-bottom:4px;align-self:flex-start">Open on YouTube →</a>
-          </div>
-        </div>
-      </div>
-    </details>
-
-    <details class="om-fade">
-      <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
-        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">02</span>
         <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Hesperdale</span>
-        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Souls-like action RPG · Solo · Aug–Nov 2026</span>
+        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Souls-like action RPG · Solo designer · Aug–Nov 2026</span>
         <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
       </summary>
       <div style="padding:6px 0 64px clamp(0px,5vw,72px);display:flex;flex-direction:column;gap:56px">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px)">
           <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
             <p style="margin:0;font-size:19px;line-height:1.5;letter-spacing:-0.01em;color:#faffe4;text-wrap:pretty">“A war ended in a single night, and the gods gave their gift to the man who won it. You are the one chosen to take it back.”</p>
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Design, code, levels</dd></div>
+              <div><dt>Team</dt><dd>Solo + outside playtester</dd></div>
+              <div><dt>Length</dt><dd>~3.5 months</dd></div>
+              <div><dt>Build</dt><dd>Playable · not publicly released</dd></div>
+            </dl>
             <div style="display:flex;flex-direction:column;gap:9px">
               <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Premise</div>
               <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">A short, complete souls-like: one hand-built estate, played from start to final boss in an evening. The story is told in cutscenes, and the official history of Cardinal Marrow's crowning turns out to be a lie.</p>
@@ -340,7 +331,132 @@
 
     <details class="om-fade">
       <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
+        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">02</span>
+        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">False Memory</span>
+        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Psychological horror · Solo designer · Playable</span>
+        <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
+      </summary>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px);padding:6px 0 64px clamp(0px,5vw,72px)">
+        <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
+          <dl class="facts">
+            <div><dt>Role</dt><dd>Level, lighting, story</dd></div>
+            <div><dt>Team</dt><dd>Solo</dd></div>
+            <div><dt>Playtime</dt><dd>~15 minutes</dd></div>
+            <div><dt>Build</dt><dd>Early access · itch.io</dd></div>
+          </dl>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Goal</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">A 15-minute psychological horror story told through the space itself. The point was storytelling and environment-led level design, so the house, its light and its pacing carry the narrative, with atmosphere rather than threat as the main tool.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Guiding the player</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">No waypoints or objective markers: lighting, composition and set dressing lead the player through the house. On-screen UI is kept to a minimum so the game holds a cinematic feel from start to finish.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Scope decision</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Rather than build systems from scratch, I took the core mechanics from the Horror Engine plugin and spent the design time on the level, cinematic lighting and the eerie tone of the environment.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Process</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Sole developer; playtested externally and iterated on the results.</p>
+          </div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">Unreal Engine 5 · Maya · Horror Engine (plugin)</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="car">
+            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#0a0a0a;overflow:hidden">
+              <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
+                <img src="./assets/fm-cover.png" alt="False Memory cover art, available now in early access on itch.io" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-mainmenu.png" alt="Main menu: New Game, Settings, Credits, Quit" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-living.png" alt="Living and dining room, ceiling fans lit" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-kitchen.png" alt="Kitchen seen past a column" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-livingroom2.png" alt="Living room with bookcase and television" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-hallway.png" alt="Hallway door under a single ceiling light" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-keypad.png" alt="Keypad puzzle on a cabinet" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-redroom.png" alt="Red-lit room with subtitled dialogue" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-bathroom.png" alt="Tiled bathroom with a stained bathtub" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-bedroom.png" alt="Bedroom with piano and open wardrobe" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-piano.png" alt="Keyboard under red light" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/fm-table.png" alt="Dining table with radio, plate and bottles" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+              </div>
+              <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
+              <button type="button" class="car-arrow r" aria-label="Next image">→</button>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
+              <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
+              <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
+            </div>
+          </div>
+          <a href="https://barnode.itch.io/false-memory" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(250,255,228,.16);background:#111614;padding:18px 20px">
+            <span style="display:flex;flex-direction:column;gap:5px">
+              <span style="font-size:17px;font-weight:600;color:#faffe4">False Memory</span>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#a4d1c6">Early access · itch.io</span>
+            </span>
+            <span class="chip" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#0b0e0d;background:#b2d8a7;padding:9px 15px;white-space:nowrap">Play ▸</span>
+          </a>
+        </div>
+      </div>
+    </details>
+
+    <details class="om-fade">
+      <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
         <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">03</span>
+        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Project Arc</span>
+        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Real-time archviz · Level &amp; UI design · Client work</span>
+        <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
+      </summary>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px);padding:6px 0 56px clamp(0px,5vw,72px)">
+        <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Scope</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Directed level design, interface, motion and colour for a product that began as personal work and was subsequently commissioned.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Problem solved</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Diagnosed a first-launch stutter caused by driver shader compilation and specified a shader preparation stage to resolve it.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Status</div>
+            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84)">Unreal Engine 5. Complete, awaiting deployment.</p>
+          </div>
+          <a href="https://youtu.be/bsz7VxMZJns" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;border-bottom:1px solid #3d8e79;padding-bottom:4px;align-self:flex-start">Watch the walkthrough →</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="car">
+            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#111614;overflow:hidden">
+              <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
+                <img src="./assets/arch-mainmenu.png" alt="Atelier OS main menu" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-kitchen.png" alt="Kitchen, real-time interior render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-living.png" alt="Living room, real-time interior render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-gaming.png" alt="Study and gaming setup render" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-configure.png" alt="In-scene furniture configurator" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-compare-cart.png" alt="Variant compare view and cart" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-settings.png" alt="Graphics settings panel" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-loading.png" alt="Scene compile and shader preparation stage" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+                <img src="./assets/arch-loadsave.png" alt="Load save dialog over a saved scene" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
+              </div>
+              <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
+              <button type="button" class="car-arrow r" aria-label="Next image">→</button>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
+              <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
+              <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Full walkthrough</div>
+            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#111614;border:1px solid rgba(250,255,228,.14)">
+              <iframe src="https://www.youtube-nocookie.com/embed/bsz7VxMZJns?rel=0" title="ProjectArch walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;display:block"></iframe>
+            </div>
+            <a href="https://youtu.be/bsz7VxMZJns" target="_blank" rel="noopener" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;border-bottom:1px solid #3d8e79;padding-bottom:4px;align-self:flex-start">Open on YouTube →</a>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <details class="om-fade">
+      <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
+        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">04</span>
         <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">FORMA</span>
         <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Tournament web app · Solo · Oct 2026</span>
         <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
@@ -406,7 +522,7 @@
 
     <details class="om-fade">
       <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
-        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">04</span>
+        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">05</span>
         <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">Virtual Production Pipeline</span>
         <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">Degree showcase · Grade A · externally examined</span>
         <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
@@ -436,66 +552,6 @@
             <iframe src="./assets/Virtual-Production-Handbook.pdf#view=FitH" title="Virtual Production Handbook" loading="lazy" style="width:100%;height:min(72vh,780px);min-height:420px;border:0;display:block;background:#faffe4"></iframe>
           </div>
           <a class="chip" href="./assets/Virtual-Production-Handbook.pdf" download style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#0b0e0d;background:#b2d8a7;padding:10px 16px;align-self:flex-start">Download PDF ↓</a>
-        </div>
-      </div>
-    </details>
-
-
-    <details class="om-fade">
-      <summary class="om-row" style="display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto) 28px;align-items:baseline;gap:20px;padding:32px 0 30px;border-top:1px solid rgba(250,255,228,.12)">
-        <span class="om-num" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3d8e79;transition:color .25s">05</span>
-        <span class="om-title" style="font-size:clamp(26px,3.2vw,40px);line-height:1.06;letter-spacing:-0.03em;font-weight:600;transition:color .25s">False Memory</span>
-        <span class="om-meta" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#a4d1c6;text-align:right;max-width:34ch">First-person psychological horror · Playable</span>
-        <span class="om-caret" style="justify-self:end;font-size:20px;color:#3d8e79;transition:transform .3s;line-height:1">+</span>
-      </summary>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(32px,4vw,56px);padding:6px 0 64px clamp(0px,5vw,72px)">
-        <div style="display:flex;flex-direction:column;gap:30px;max-width:52ch">
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Design</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Designed level and lighting for a narrative horror game using atmosphere rather than threat as the primary tool.</p>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Writing</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Wrote a short-form story resolving in one sitting; scoped around third-party systems to keep design effort on environment and narrative.</p>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:9px">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79">Process</div>
-            <p style="margin:0;font-size:16.5px;line-height:1.66;color:rgba(250,255,228,.84);text-wrap:pretty">Sole developer; playtested externally and iterated on the results.</p>
-          </div>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">Unreal Engine 5 · Maya</div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:14px">
-          <div class="car">
-            <div style="position:relative;width:100%;aspect-ratio:16/9;background:#0a0a0a;overflow:hidden">
-              <div class="car-track" style="display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)">
-                <img src="./assets/fm-cover.png" alt="False Memory cover art, available now in early access on itch.io" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-mainmenu.png" alt="Main menu: New Game, Settings, Credits, Quit" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-living.png" alt="Living and dining room, ceiling fans lit" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-kitchen.png" alt="Kitchen seen past a column" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-livingroom2.png" alt="Living room with bookcase and television" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-hallway.png" alt="Hallway door under a single ceiling light" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-keypad.png" alt="Keypad puzzle on a cabinet" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-redroom.png" alt="Red-lit room with subtitled dialogue" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-bathroom.png" alt="Tiled bathroom with a stained bathtub" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-bedroom.png" alt="Bedroom with piano and open wardrobe" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-piano.png" alt="Keyboard under red light" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-                <img src="./assets/fm-table.png" alt="Dining table with radio, plate and bottles" style="flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block">
-              </div>
-              <button type="button" class="car-arrow l" aria-label="Previous image">←</button>
-              <button type="button" class="car-arrow r" aria-label="Next image">→</button>
-            </div>
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px">
-              <div class="car-dots" style="display:flex;align-items:center;gap:0"></div>
-              <div class="car-counter" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#a4d1c6;white-space:nowrap"></div>
-            </div>
-          </div>
-          <a href="https://barnode.itch.io/false-memory" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(250,255,228,.16);background:#111614;padding:18px 20px">
-            <span style="display:flex;flex-direction:column;gap:5px">
-              <span style="font-size:17px;font-weight:600;color:#faffe4">False Memory</span>
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#a4d1c6">Early access · itch.io</span>
-            </span>
-            <span class="chip" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#0b0e0d;background:#b2d8a7;padding:9px 15px;white-space:nowrap">Play ▸</span>
-          </a>
         </div>
       </div>
     </details>
@@ -617,41 +673,8 @@
 
   </section>
 
-  <section id="practice" style="padding:96px 0;border-bottom:1px solid rgba(250,255,228,.12)" class="om-fade">
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79;margin-bottom:48px">Practice</div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:44px 40px">
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:17px;font-weight:600;color:#b2d8a7">Real-time &amp; virtual production</div>
-        <div style="font-size:15.5px;line-height:1.72;color:rgba(250,255,228,.72)">Unreal Engine 5 · Composure · Lightcraft Jetset · Autoshot · Beeble AI · USD/USDZ · PBR workflows · camera tracking</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:17px;font-weight:600;color:#b2d8a7">Design</div>
-        <div style="font-size:15.5px;line-height:1.72;color:rgba(250,255,228,.72)">Level design · environment composition · UI · narrative · art direction · brand identity</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:17px;font-weight:600;color:#b2d8a7">3D &amp; technical art</div>
-        <div style="font-size:15.5px;line-height:1.72;color:rgba(250,255,228,.72)">Maya: rigging, skinning, model repair, keyframe animation</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:17px;font-weight:600;color:#b2d8a7">Software</div>
-        <div style="font-size:15.5px;line-height:1.72;color:rgba(250,255,228,.72)">DaVinci Resolve · Photoshop · Illustrator · Animate · drone videography</div>
-      </div>
-    </div>
-  </section>
-
-  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:clamp(48px,6vw,80px);padding:96px 0;border-bottom:1px solid rgba(250,255,228,.12)" class="om-fade">
-    <div>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79;margin-bottom:36px">Education</div>
-      <div style="font-size:22px;font-weight:600;letter-spacing:-0.02em;line-height:1.28;max-width:26ch">B.Sc. (Hons.) Animation &amp; Multimedia</div>
-      <div style="margin-top:10px;font-size:16px;color:rgba(250,255,228,.74)">Birla Institute of Technology, Mesra, Noida</div>
-      <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#a4d1c6">
-        <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">2023-2027</span>
-        <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">CGPA 8.27 / 10</span>
-        <span style="border:1px solid rgba(250,255,228,.18);padding:6px 11px">Final-year average 9.00</span>
-      </div>
-      <div style="margin-top:24px;font-size:15.5px;line-height:1.7;color:rgba(250,255,228,.66);max-width:46ch">A+ in Game Design, Game Engine, 3D Compositing for Camera, UI/UX and Production Design Workshop.</div>
-    </div>
-    <div>
+  <section id="leadership" style="padding:96px 0;border-bottom:1px solid rgba(250,255,228,.12)" class="om-fade">
+    <div style="max-width:64ch">
       <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d8e79;margin-bottom:36px">Leadership</div>
       <div style="font-size:22px;font-weight:600;letter-spacing:-0.02em;line-height:1.28;max-width:26ch">eSports Championship, Co-Organiser</div>
       <div style="margin-top:10px;font-size:16px;color:rgba(250,255,228,.74)">BIT Noida Sports Club · 2025, 2026</div>
@@ -717,7 +740,7 @@
   }
   setInterval(advance, HOLD_MS);
 })();
-// Carousels - one function drives all three (Project Arc, Hesperdale, FORMA, False Memory)
+// Carousels - one function drives all four (Hesperdale, False Memory, Project Arc, FORMA)
 document.querySelectorAll('.car').forEach(function (car) {
   var track = car.querySelector('.car-track');
   var n = track.children.length;
